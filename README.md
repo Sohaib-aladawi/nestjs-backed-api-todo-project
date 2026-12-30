@@ -1,14 +1,14 @@
-<img width="100%" alt="NestJS Todo API" src="https://capsule-render.vercel.app/api?type=waving&color=0:450a0a,50:e0234e,100:fb7185&height=200&section=header&text=NestJS%20Todo%20API&fontSize=46&fontColor=ffffff&fontAlignY=35&desc=REST%20API%20with%20JWT%20authentication&descSize=18&descAlignY=55&animation=fadeIn" />
+<img width="100%" alt="NestJS Todo API" src="https://capsule-render.vercel.app/api?type=waving&color=0:450a0a,50:e0234e,100:fb7185&height=200&section=header&text=NestJS%20Todo%20API&fontSize=46&fontColor=ffffff&fontAlignY=35&desc=REST%20API%20with%20JWT%20authentication&descSize=18&descAlignY=55" />
 
 <div align="center">
-
-<img src="https://nestjs.com/img/logo-small.svg" width="90" alt="NestJS logo" />
-
+<p><img src="https://nestjs.com/img/logo-small.svg" width="90" alt="NestJS logo" /></p>
+<p>
 <img alt="NestJS" src="https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white" />
 <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
 <img alt="TypeORM" src="https://img.shields.io/badge/TypeORM-FE0803?style=for-the-badge&logo=typeorm&logoColor=white" />
 <img alt="MySQL" src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
 <img alt="JWT" src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" />
+</p>
 
 <p><i>A REST API for todos with user accounts and JWT login, built to practise NestJS.</i></p>
 
